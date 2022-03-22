@@ -1,5 +1,5 @@
-### m-ex Wiki
+# m-ex Wiki
 
-# Welcome!
+### Welcome!
 
 Welcome to the m-ex wiki!
